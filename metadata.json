@@ -1,0 +1,6 @@
+{
+  "name": "CrimeLog SA",
+  "description": "South African incident reporting, secure evidence vault, case tracking, and scam verification platform.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
